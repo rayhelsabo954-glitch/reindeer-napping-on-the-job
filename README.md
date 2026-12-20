@@ -9,6 +9,8 @@ fast asleep in the snow on Christmas Eve, harness half on and slipping over
 one eye, jingle bells tangled in its antlers, tongue out and drooling, one
 hoof snoozing a ringing alarm clock — while Santa's fully loaded sleigh
 waits behind it and Santa's boot taps impatiently at the edge of frame.
+The gag needs no words: the whole night is ready to fly except the one
+reindeer who was supposed to pull it, and he has just hit snooze.
 
 ## Run it
 
